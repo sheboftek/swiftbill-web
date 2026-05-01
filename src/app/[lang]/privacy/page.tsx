@@ -817,22 +817,40 @@ export default async function PrivacyPage({
               tax-related data (VAT numbers, tax rates, compliance fields)
               solely to populate your documents as you direct.
             </p>
-            <p className="mt-3 text-[#6a6a84]">
-              <strong className="text-[#151515]">
-                ZATCA Phase 2 (Saudi Arabia users):
-              </strong>{" "}
-              When you opt in to ZATCA Phase 2 features, we additionally
-              process your invoice data, customer information, business
-              profile fields (including your Saudi VAT registration number),
-              and cryptographic artifacts (such as your Cryptographic Stamp
-              Identifier &mdash; &quot;CSID&quot; &mdash; and associated keys)
-              for the sole purpose of generating ZATCA-compliant invoices and
-              submitting them to ZATCA&apos;s clearance and reporting endpoints
-              on your behalf. This data is processed using industry-standard
-              cloud infrastructure and is retained for the duration required
-              by Saudi tax law (currently six years) so you can satisfy ZATCA
-              audit requests.
-            </p>
+            {lang === "ar" ? (
+              <p className="mt-3 text-[#6a6a84]" dir="rtl">
+                <strong className="text-[#151515]">
+                  المرحلة الثانية لـ ZATCA (مستخدمو المملكة العربية السعودية):
+                </strong>{" "}
+                عند تفعيلك لميزات المرحلة الثانية لـ ZATCA، نقوم بمعالجة
+                إضافية لبيانات فواتيرك ومعلومات عملائك وحقول ملف عملك (بما
+                في ذلك رقم تسجيل ضريبة القيمة المضافة السعودي)، والمواد
+                التشفيرية (مثل معرّف الختم التشفيري &mdash; &quot;CSID&quot;
+                &mdash; والمفاتيح المرتبطة به) لغرض وحيد هو إصدار فواتير
+                متوافقة مع ZATCA وإرسالها إلى نقاط الاعتماد والتقرير في
+                ZATCA نيابةً عنك. تُعالج هذه البيانات باستخدام بنية تحتية
+                سحابية وفق المعايير الصناعية، ويتم الاحتفاظ بها للمدة التي
+                يقتضيها قانون الضرائب السعودي (حاليًا ست سنوات) حتى تتمكن
+                من تلبية طلبات تدقيق ZATCA.
+              </p>
+            ) : (
+              <p className="mt-3 text-[#6a6a84]">
+                <strong className="text-[#151515]">
+                  ZATCA Phase 2 (Saudi Arabia users):
+                </strong>{" "}
+                When you opt in to ZATCA Phase 2 features, we additionally
+                process your invoice data, customer information, business
+                profile fields (including your Saudi VAT registration number),
+                and cryptographic artifacts (such as your Cryptographic Stamp
+                Identifier &mdash; &quot;CSID&quot; &mdash; and associated
+                keys) for the sole purpose of generating ZATCA-compliant
+                invoices and submitting them to ZATCA&apos;s clearance and
+                reporting endpoints on your behalf. This data is processed
+                using industry-standard cloud infrastructure and is retained
+                for the duration required by Saudi tax law (currently six
+                years) so you can satisfy ZATCA audit requests.
+              </p>
+            )}
             <p className="mt-3 text-[#6a6a84]">
               <strong className="text-[#151515]">Important Disclaimer:</strong>{" "}
               SwiftBill is NOT a certified tax compliance provider. We are not

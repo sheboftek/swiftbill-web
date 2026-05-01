@@ -583,21 +583,39 @@ export default async function TermsPage({
                 compliance matters. Do not rely on SwiftBill as your sole
                 source of tax compliance.
               </li>
-              <li className="mt-2">
-                <strong>ZATCA Phase 2 Specifics (Saudi Arabia).</strong>{" "}
-                SwiftBill&apos;s ZATCA Phase 2 features generate UBL 2.1
-                invoices, apply XAdES cryptographic signatures, and submit
-                invoices to ZATCA&apos;s clearance and reporting endpoints on
-                your behalf. Use of these features is conditioned on you (a)
-                holding a valid Saudi VAT registration; (b) maintaining an
-                active account with the Fatoora portal
-                (fatoora.zatca.gov.sa); and (c) acknowledging the in-app
-                consent shown when you first open the ZATCA Center. SwiftBill
-                does not guarantee that any specific invoice will be cleared
-                or reported successfully, and any ZATCA fines, penalties, or
-                audit findings arising from your invoices are your sole
-                responsibility.
-              </li>
+              {lang === "ar" ? (
+                <li className="mt-2" dir="rtl">
+                  <strong>
+                    تفاصيل المرحلة الثانية لـ ZATCA (المملكة العربية السعودية).
+                  </strong>{" "}
+                  تُنشئ ميزات المرحلة الثانية لـ ZATCA في SwiftBill فواتير
+                  بصيغة UBL 2.1، وتطبّق توقيعات XAdES التشفيرية، وترسل
+                  الفواتير إلى نقاط الاعتماد والتقرير في ZATCA نيابةً عنك.
+                  يُشترط لاستخدام هذه الميزات: (أ) امتلاك تسجيل ضريبة قيمة
+                  مضافة سعودي ساري المفعول؛ (ب) الاحتفاظ بحساب نشط على بوابة
+                  فاتورة (fatoora.zatca.gov.sa)؛ (ج) الإقرار بالموافقة داخل
+                  التطبيق التي تظهر عند فتح مركز ZATCA لأول مرة. لا يضمن
+                  SwiftBill اعتماد أو تقرير أي فاتورة بعينها بنجاح، وأي
+                  غرامات أو عقوبات أو نتائج تدقيق من ZATCA تنشأ من فواتيرك
+                  تتحمّلها أنت وحدك.
+                </li>
+              ) : (
+                <li className="mt-2">
+                  <strong>ZATCA Phase 2 Specifics (Saudi Arabia).</strong>{" "}
+                  SwiftBill&apos;s ZATCA Phase 2 features generate UBL 2.1
+                  invoices, apply XAdES cryptographic signatures, and submit
+                  invoices to ZATCA&apos;s clearance and reporting endpoints
+                  on your behalf. Use of these features is conditioned on you
+                  (a) holding a valid Saudi VAT registration; (b) maintaining
+                  an active account with the Fatoora portal
+                  (fatoora.zatca.gov.sa); and (c) acknowledging the in-app
+                  consent shown when you first open the ZATCA Center.
+                  SwiftBill does not guarantee that any specific invoice will
+                  be cleared or reported successfully, and any ZATCA fines,
+                  penalties, or audit findings arising from your invoices are
+                  your sole responsibility.
+                </li>
+              )}
             </ul>
           </div>
 
