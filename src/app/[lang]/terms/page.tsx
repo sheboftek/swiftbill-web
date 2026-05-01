@@ -20,7 +20,7 @@ export default async function TermsPage({
           {t(lang, "terms.title")}
         </h3>
         <p className="mt-4 text-[16px] text-[#808099]">
-          Last updated: March 28, 2026
+          Last updated: May 1, 2026
         </p>
 
         <div className="mt-12 flex flex-col gap-10 text-[18px] leading-[160%] text-[#151515]">
@@ -296,15 +296,16 @@ export default async function TermsPage({
               following restrictions:
             </p>
             <ul className="mt-4 list-disc ps-6 text-[#6a6a84]">
-              <li className="mt-2">1 invoice per calendar month</li>
-              <li className="mt-2">1 receipt per calendar month</li>
+              <li className="mt-2">3 invoices per calendar month</li>
+              <li className="mt-2">3 receipts per calendar month</li>
+              <li className="mt-2">1 estimate per calendar month</li>
               <li className="mt-2">
                 Classic template only (no access to other 14 templates)
               </li>
               <li className="mt-2">Basic reports only</li>
               <li className="mt-2">Cloud sync included</li>
               <li className="mt-2">
-                No access to estimates, contracts, or credit notes
+                No access to contracts or credit notes
               </li>
               <li className="mt-2">
                 No AI-powered features (document generation, OCR, smart
@@ -581,6 +582,21 @@ export default async function TermsPage({
                 professional, licensed accountant, or legal advisor for all tax
                 compliance matters. Do not rely on SwiftBill as your sole
                 source of tax compliance.
+              </li>
+              <li className="mt-2">
+                <strong>ZATCA Phase 2 Specifics (Saudi Arabia).</strong>{" "}
+                SwiftBill&apos;s ZATCA Phase 2 features generate UBL 2.1
+                invoices, apply XAdES cryptographic signatures, and submit
+                invoices to ZATCA&apos;s clearance and reporting endpoints on
+                your behalf. Use of these features is conditioned on you (a)
+                holding a valid Saudi VAT registration; (b) maintaining an
+                active account with the Fatoora portal
+                (fatoora.zatca.gov.sa); and (c) acknowledging the in-app
+                consent shown when you first open the ZATCA Center. SwiftBill
+                does not guarantee that any specific invoice will be cleared
+                or reported successfully, and any ZATCA fines, penalties, or
+                audit findings arising from your invoices are your sole
+                responsibility.
               </li>
             </ul>
           </div>

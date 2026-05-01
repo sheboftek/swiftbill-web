@@ -818,6 +818,22 @@ export default async function PrivacyPage({
               solely to populate your documents as you direct.
             </p>
             <p className="mt-3 text-[#6a6a84]">
+              <strong className="text-[#151515]">
+                ZATCA Phase 2 (Saudi Arabia users):
+              </strong>{" "}
+              When you opt in to ZATCA Phase 2 features, we additionally
+              process your invoice data, customer information, business
+              profile fields (including your Saudi VAT registration number),
+              and cryptographic artifacts (such as your Cryptographic Stamp
+              Identifier &mdash; &quot;CSID&quot; &mdash; and associated keys)
+              for the sole purpose of generating ZATCA-compliant invoices and
+              submitting them to ZATCA&apos;s clearance and reporting endpoints
+              on your behalf. This data is processed using industry-standard
+              cloud infrastructure and is retained for the duration required
+              by Saudi tax law (currently six years) so you can satisfy ZATCA
+              audit requests.
+            </p>
+            <p className="mt-3 text-[#6a6a84]">
               <strong className="text-[#151515]">Important Disclaimer:</strong>{" "}
               SwiftBill is NOT a certified tax compliance provider. We are not
               accredited, endorsed, or certified by the Zakat, Tax and Customs
