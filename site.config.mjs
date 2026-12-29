@@ -1,5 +1,6 @@
 // The one place for the address, the store link and the price.
 export const SITE = "https://getswiftbill.app";
+export const APP_NAME = "Migraine Tracker - MigraCue"; // the name on this site (founder, 29 Dec 2026)
 export const APP_ID = "6762401552";
 export const STORE = `https://apps.apple.com/us/app/id${APP_ID}`;
 export const PRICE = "Free for 5 days, then $7.99 a month or $59.99 a year.";
