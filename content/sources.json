@@ -1,0 +1,1187 @@
+{
+ "ada_employers": {
+  "url": "https://www.eeoc.gov/publications/ada-your-responsibilities-employer",
+  "title": "The ADA: Your Responsibilities as an Employer.",
+  "from": "US Equal Employment Opportunity Commission."
+ },
+ "amf_acute-migraine-treatments": {
+  "url": "https://americanmigrainefoundation.org/resource-library/acute-migraine-treatments/",
+  "title": "Commonly Used Acute Migraine Treatments.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_diary": {
+  "url": "https://americanmigrainefoundation.org/resource-library/headache-journals/",
+  "title": "Headache Journals: Tracking Your Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_diet-and-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/diet-and-migraine/",
+  "title": "Diet and Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_first-time-visit-to-the-headache-doctor": {
+  "url": "https://americanmigrainefoundation.org/resource-library/first-time-visit-to-the-headache-doctor/",
+  "title": "What to Expect From a First-Time Visit to a Headache Specialist.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_fmla-for-migraine-employees": {
+  "url": "https://americanmigrainefoundation.org/resource-library/fmla-for-migraine-employees/",
+  "title": "Know Your Rights: FMLA for Employees With Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_gepants-ditans-therapies": {
+  "url": "https://americanmigrainefoundation.org/resource-library/gepants-ditans-therapies/",
+  "title": "Gepants and Ditans Therapies.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_hormonal-menstrual-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/hormonal-menstrual-migraine/",
+  "title": "Hormonal & Menstrual Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_how-to-deal-with-postdrome": {
+  "url": "https://americanmigrainefoundation.org/resource-library/how-to-deal-with-postdrome/",
+  "title": "The Science of Migraine - Dealing With Postdrome.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_managing-migraine-exercise": {
+  "url": "https://americanmigrainefoundation.org/resource-library/managing-migraine-exercise/",
+  "title": "Managing Migraine with Exercise.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_medication-overuse-headache-3": {
+  "url": "https://americanmigrainefoundation.org/resource-library/medication-overuse-headache-3/",
+  "title": "Medication Overuse Headache.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_menstrual-migraine-and-hormones-understanding-the-connection": {
+  "url": "https://americanmigrainefoundation.org/resource-library/menstrual-migraine-and-hormones-understanding-the-connection/",
+  "title": "Menstrual Migraine and Hormones: Understanding the Connection.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-and-exercise-benefits": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-and-exercise-benefits/",
+  "title": "Migraine and Exercise.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-aura-without-headache": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-aura-without-headache/",
+  "title": "Migraine Aura without Headache.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-hangover": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-hangover/",
+  "title": "Migraine Hangover - What is Postdrome?",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-in-the-emergency-department": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-in-the-emergency-department/",
+  "title": "Migraine in the Emergency Department: When to Go to the ED for Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-let-down-headache": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-let-down-headache/",
+  "title": "Migraine “Let Down\" Headache.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_migraine-prodrome-symptoms-prevention": {
+  "url": "https://americanmigrainefoundation.org/resource-library/migraine-prodrome-symptoms-prevention/",
+  "title": "Migraine Prodrome: Symptoms and Prevention.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_photophobia-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/photophobia-migraine/",
+  "title": "Photophobia (Light Sensitivity) and Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_sleep-headache": {
+  "url": "https://americanmigrainefoundation.org/resource-library/sleep-headache/",
+  "title": "The Relationship Between Sleep, Headache, And Pain.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_sleep-insomnia-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/sleep-insomnia-migraine/",
+  "title": "Sleep, Insomnia and Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_taking-migraine-emergency-room": {
+  "url": "https://americanmigrainefoundation.org/resource-library/taking-migraine-emergency-room/",
+  "title": "Taking Your Migraine to the Emergency Room.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_talking-to-your-doctor-about-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/talking-to-your-doctor-about-migraine/",
+  "title": "A Guide to Talking to Your Doctor About Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_timeline": {
+  "url": "https://americanmigrainefoundation.org/resource-library/timeline-migraine-attack/",
+  "title": "The Timeline of a Migraine Attack.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_triggers": {
+  "url": "https://americanmigrainefoundation.org/resource-library/top-10-migraine-triggers/",
+  "title": "Top 10 Migraine Triggers and How to Deal with Them.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_understanding-migraine-aura": {
+  "url": "https://americanmigrainefoundation.org/resource-library/understanding-migraine-aura/",
+  "title": "Migraine With Aura: Types, Symptoms & Treatments.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_what-is-chronic-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/what-is-chronic-migraine/",
+  "title": "What Is Chronic Migraine?",
+  "from": "American Migraine Foundation."
+ },
+ "amf_what-is-medication-overuse-headache": {
+  "url": "https://americanmigrainefoundation.org/resource-library/what-is-medication-overuse-headache/",
+  "title": "Spotlight On: Medication Overuse Headache and Prevention.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_what-to-do-when-migraine-strikes-at-work": {
+  "url": "https://americanmigrainefoundation.org/resource-library/what-to-do-when-migraine-strikes-at-work/",
+  "title": "What to do When a Migraine Comes Out of Nowhere and You Are at Work.",
+  "from": "American Migraine Foundation."
+ },
+ "amf_workplace-accommodations-for-migraine": {
+  "url": "https://americanmigrainefoundation.org/resource-library/workplace-accommodations-for-migraine/",
+  "title": "Workplace Accommodations for People Living With Migraine.",
+  "from": "American Migraine Foundation."
+ },
+ "apple_guide_weather2": {
+  "url": "https://support.apple.com/en-us/105038",
+  "title": "Feature availability and data sources in the Weather app.",
+  "from": "Apple Support."
+ },
+ "apple_weather": {
+  "url": "https://support.apple.com/guide/iphone/check-the-weather-iph1ac0b35f/ios",
+  "title": "Check the weather on iPhone.",
+  "from": "Apple Support."
+ },
+ "apple_whitepoint": {
+  "url": "https://support.apple.com/guide/iphone/change-display-colors-iph3e2e1fb0/ios",
+  "title": "Change display colors on iPhone to make it easier to see what’s onscreen.",
+  "from": "Apple Support."
+ },
+ "cfr1630_2": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/1630.2",
+  "title": "29 CFR § 1630.2 - Definitions.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr25_841": {
+  "url": "https://www.law.cornell.edu/cfr/text/14/25.841",
+  "title": "14 CFR § 25.841 - Pressurized cabins.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr3_159": {
+  "url": "https://www.law.cornell.edu/cfr/text/38/3.159",
+  "title": "38 CFR § 3.159 - Department of Veterans Affairs assistance in developing claims.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_102": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.102",
+  "title": "29 CFR § 825.102 - Definitions.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_110": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.110",
+  "title": "29 CFR § 825.110 - Eligible employee.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_113": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.113",
+  "title": "29 CFR § 825.113 - Serious health condition.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_115": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.115",
+  "title": "29 CFR § 825.115 - Continuing treatment.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_200": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.200",
+  "title": "29 CFR § 825.200 - Amount of leave.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_202": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.202",
+  "title": "29 CFR § 825.202 - Intermittent leave or reduced leave schedule.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_220": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.220",
+  "title": "29 CFR § 825.220 - Protection for employees who request leave or otherwise assert FMLA rights.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_303": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.303",
+  "title": "29 CFR § 825.303 - Employee notice requirements for unforeseeable FMLA leave.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_305": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.305",
+  "title": "29 CFR § 825.305 - Certification, general rule.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_306": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.306",
+  "title": "29 CFR § 825.306 - Content of medical certification for leave taken because of an employee's own serious health condition or the serious health condition of a family member.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cfr825_308": {
+  "url": "https://www.law.cornell.edu/cfr/text/29/825.308",
+  "title": "29 CFR § 825.308 - Recertifications for leave taken because of an employee's own serious health condition or the serious health condition of a family member.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "cornell_4124a": {
+  "url": "https://www.law.cornell.edu/cfr/text/38/4.124a",
+  "title": "38 CFR § 4.124a - neurological conditions and convulsive disorders.",
+  "from": "Code of Federal Regulations, Cornell Legal Information Institute."
+ },
+ "ecfr_4124a": {
+  "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-4/subpart-B/subject-group-ECFRab3ca55f4548afe/section-4.124a",
+  "title": "38 CFR 4.124a, Schedule of ratings: neurological conditions.",
+  "from": "Electronic Code of Federal Regulations."
+ },
+ "fda_acetaminophen": {
+  "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen",
+  "title": "Acetaminophen.",
+  "from": "US Food and Drug Administration."
+ },
+ "fda_caffeine": {
+  "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+  "title": "Spilling the Beans: How Much Caffeine is Too Much?",
+  "from": "US Food and Drug Administration."
+ },
+ "ichd_altitude": {
+  "url": "https://ichd-3.org/10-headache-attributed-to-disorder-of-homoeostasis/10-1-headache-attributed-to-hypoxia-andor-hypercapnia/",
+  "title": "10.1 Headache attributed to hypoxia and/or hypercapnia.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_aura": {
+  "url": "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/",
+  "title": "1.2 Migraine with aura.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_chronic": {
+  "url": "https://ichd-3.org/1-migraine/1-3-chronic-migraine/",
+  "title": "1.3 Chronic migraine.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_cluster": {
+  "url": "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias/3-1-cluster-headache/",
+  "title": "3.1 Cluster headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_fasting": {
+  "url": "https://ichd-3.org/10-headache-attributed-to-disorder-of-homoeostasis/10-5-headache-attributed-to-fasting/",
+  "title": "10.5 Headache attributed to fasting.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/",
+  "title": "8.2 Medication-overuse headache (MOH).",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_acet": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-3-simple-analgesic-overuse-headache/8-2-3-1-paracetamol-acetaminophen-overuse-headache/",
+  "title": "8.2.3.1 Paracetamol (acetaminophen)-overuse headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_combo": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-5-combination-analgesic-overuse-headache/",
+  "title": "8.2.5 Combination-analgesic-overuse1 headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_ergot": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-1-ergotamine-overuse-headache/",
+  "title": "8.2.1 Ergotamine-overuse headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_multi": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-6-medication-overuse-headache-attributed-to-multiple-drug-classes-not-individually-overused/",
+  "title": "8.2.6 Medication-overuse headache attributed to multiple drug classes not individually overused.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_opioid": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-4-opioid-overuse-headache/",
+  "title": "8.2.4 Opioid-overuse headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_moh_triptan": {
+  "url": "https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-2-triptan-overuse-headache/",
+  "title": "8.2.2 Triptan-overuse headache.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_mwoa": {
+  "url": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/",
+  "title": "1.1 Migraine without aura.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_status": {
+  "url": "https://ichd-3.org/1-migraine/1-4-complications-of-migraine/1-4-1-status-migrainosus/",
+  "title": "1.4.1 Status migrainosus.",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "ichd_tth": {
+  "url": "https://ichd-3.org/2-tension-type-headache/",
+  "title": "2. Tension-type headache (TTH).",
+  "from": "International Classification of Headache Disorders, ICHD-3."
+ },
+ "jan_migraine": {
+  "url": "https://askjan.org/disabilities/Migraines.cfm",
+  "title": "Migraine: accommodation ideas.",
+  "from": "Job Accommodation Network."
+ },
+ "mb_account": {
+  "url": "https://migrainebuddy.com/help-center/category/account-data/",
+  "title": "Account and data.",
+  "from": "Migraine Buddy help center."
+ },
+ "mb_using": {
+  "url": "https://migrainebuddy.com/help-center/category/using-migraine-buddy/",
+  "title": "Using Migraine Buddy.",
+  "from": "Migraine Buddy help center."
+ },
+ "med_acetaminophen": {
+  "url": "https://medlineplus.gov/druginfo/meds/a681004.html",
+  "title": "Acetaminophen.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_botox": {
+  "url": "https://medlineplus.gov/druginfo/meds/a608013.html",
+  "title": "OnabotulinumtoxinA Injection.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_erenumab": {
+  "url": "https://medlineplus.gov/druginfo/meds/a618029.html",
+  "title": "Erenumab-aooe Injection.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_ibuprofen": {
+  "url": "https://medlineplus.gov/druginfo/meds/a682159.html",
+  "title": "Ibuprofen.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_naproxen": {
+  "url": "https://medlineplus.gov/druginfo/meds/a681029.html",
+  "title": "Naproxen.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_propranolol": {
+  "url": "https://medlineplus.gov/druginfo/meds/a682607.html",
+  "title": "Propranolol.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_rimegepant": {
+  "url": "https://medlineplus.gov/druginfo/meds/a620031.html",
+  "title": "Rimegepant.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_sumatriptan": {
+  "url": "https://medlineplus.gov/druginfo/meds/a601116.html",
+  "title": "Sumatriptan.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_topiramate": {
+  "url": "https://medlineplus.gov/druginfo/meds/a697012.html",
+  "title": "Topiramate.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "med_valproic": {
+  "url": "https://medlineplus.gov/druginfo/meds/a682412.html",
+  "title": "Valproic Acid.",
+  "from": "MedlinePlus Drug Information, National Library of Medicine."
+ },
+ "medline_enc_migraine": {
+  "url": "https://medlineplus.gov/ency/article/000709.htm",
+  "title": "Migraine (encyclopedia).",
+  "from": "MedlinePlus, National Library of Medicine."
+ },
+ "medline_headache_er": {
+  "url": "https://medlineplus.gov/ency/article/003024.htm",
+  "title": "Headache.",
+  "from": "MedlinePlus, National Library of Medicine."
+ },
+ "mlp_altitude": {
+  "url": "https://medlineplus.gov/ency/article/000133.htm",
+  "title": "Acute mountain sickness.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_cluster": {
+  "url": "https://medlineplus.gov/ency/article/000786.htm",
+  "title": "Cluster headache.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_dehydration": {
+  "url": "https://medlineplus.gov/ency/article/000982.htm",
+  "title": "Dehydration.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_headache_danger": {
+  "url": "https://medlineplus.gov/ency/patientinstructions/000424.htm",
+  "title": "Headaches - danger signs.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_migraine_selfcare": {
+  "url": "https://medlineplus.gov/ency/patientinstructions/000420.htm",
+  "title": "Managing migraines at home.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_prem": {
+  "url": "https://medlineplus.gov/premenstrualsyndrome.html",
+  "title": "Premenstrual Syndrome.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_sleepapnea": {
+  "url": "https://medlineplus.gov/ency/article/000811.htm",
+  "title": "Obstructive sleep apnea - adults.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_stroke": {
+  "url": "https://medlineplus.gov/ency/article/000726.htm",
+  "title": "Stroke.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "mlp_tension": {
+  "url": "https://medlineplus.gov/ency/article/000797.htm",
+  "title": "Tension headache.",
+  "from": "MedlinePlus Medical Encyclopedia, National Library of Medicine."
+ },
+ "nccih": {
+  "url": "https://www.nccih.nih.gov/health/headaches-what-you-need-to-know",
+  "title": "Headaches: What You Need To Know.",
+  "from": "National Center for Complementary and Integrative Health."
+ },
+ "niaaa_drink": {
+  "url": "https://www.niaaa.nih.gov/alcohols-effects-health/what-standard-drink",
+  "title": "What Is A Standard Drink?",
+  "from": "National Institute on Alcohol Abuse and Alcoholism."
+ },
+ "ninds_headache": {
+  "url": "https://www.ninds.nih.gov/health-information/disorders/headache",
+  "title": "Headache.",
+  "from": "National Institute of Neurological Disorders and Stroke."
+ },
+ "ninds_migraine": {
+  "url": "https://www.ninds.nih.gov/health-information/disorders/migraine",
+  "title": "Migraine.",
+  "from": "National Institute of Neurological Disorders and Stroke."
+ },
+ "noaa_barometer": {
+  "url": "https://www.weather.gov/bou/pressure_definitions",
+  "title": "Pressure definitions.",
+  "from": "National Weather Service / NOAA."
+ },
+ "nws_airpressure": {
+  "url": "https://www.noaa.gov/jetstream/atmosphere/air-pressure",
+  "title": "Air Pressure.",
+  "from": "National Weather Service / NOAA."
+ },
+ "nws_heat": {
+  "url": "https://www.weather.gov/safety/heat-illness",
+  "title": "Heat cramps, exhaustion, stroke.",
+  "from": "National Weather Service / NOAA."
+ },
+ "nws_lightning": {
+  "url": "https://www.weather.gov/safety/lightning-safety",
+  "title": "Lightning Safety.",
+  "from": "National Weather Service / NOAA."
+ },
+ "nws_tstorm": {
+  "url": "https://www.noaa.gov/jetstream/thunderstorms",
+  "title": "Thunderstorms.",
+  "from": "National Weather Service / NOAA."
+ },
+ "pm_10668687": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10668687/",
+  "title": "Chinook winds and migraine headache.",
+  "from": "Neurology (2000)."
+ },
+ "pm_10972634": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10972634/",
+  "title": "Comparison of naratriptan and sumatriptan in recurrence-prone migraine patients. Naratriptan International Recurrence Study Group.",
+  "from": "Clinical therapeutics (2000)."
+ },
+ "pm_11168599": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11168599/",
+  "title": "The occurrence of recall bias in pediatric headache: a comparison of questionnaire and diary data.",
+  "from": "Headache (2001)."
+ },
+ "pm_11279917": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11279917/",
+  "title": "Weekend headache: a possible role of work and life-style.",
+  "from": "Headache (1999)."
+ },
+ "pm_11294956": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11294956/",
+  "title": "Development and testing of the Migraine Disability Assessment (MIDAS) Questionnaire to assess headache-related disability.",
+  "from": "Neurology (2001)."
+ },
+ "pm_12011268": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12011268/",
+  "title": "Sinus headache or migraine? Considerations in making a differential diagnosis.",
+  "from": "Neurology (2002)."
+ },
+ "pm_12654956": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12654956/",
+  "title": "Premonitory symptoms in migraine: an electronic diary study.",
+  "from": "Neurology (2003)."
+ },
+ "pm_14533654": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14533654/",
+  "title": "Intolerance to dietary biogenic amines: a review.",
+  "from": "Annals of allergy, asthma & immunology (2003)."
+ },
+ "pm_1516220": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1516220/",
+  "title": "Circadian rhythms and migraine.",
+  "from": "Cleveland Clinic journal of medicine (1992)."
+ },
+ "pm_15186304": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15186304/",
+  "title": "The effect of weather on headache.",
+  "from": "Headache (2004)."
+ },
+ "pm_15448977": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15448977/",
+  "title": "A critical review of caffeine withdrawal: empirical validation of symptoms and signs, incidence, severity, and associated features.",
+  "from": "Psychopharmacology (2004)."
+ },
+ "pm_15482353": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15482353/",
+  "title": "Early treatment of a migraine attack while pain is still mild increases the efficacy of sumatriptan.",
+  "from": "Cephalalgia (2004)."
+ },
+ "pm_15546266": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15546266/",
+  "title": "Osmophobia and taste abnormality in migraineurs: a tertiary care study.",
+  "from": "Headache (2004)."
+ },
+ "pm_15926006": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15926006/",
+  "title": "Early triptan intervention in migraine: an overview.",
+  "from": "Neurological sciences (2005)."
+ },
+ "pm_16213917": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16213917/",
+  "title": "Sinus headache, migraine, and the otolaryngologist.",
+  "from": "Otolaryngology--head and neck surgery (2005)."
+ },
+ "pm_16999713": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16999713/",
+  "title": "Reconsidering the effects of monosodium glutamate: a literature review.",
+  "from": "Journal of the American Academy of Nurse Practitioners (2006)."
+ },
+ "pm_17376107": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17376107/",
+  "title": "Prospective analysis of factors related to migraine attacks: the PAMINA study.",
+  "from": "Cephalalgia (2007)."
+ },
+ "pm_17403039": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17403039/",
+  "title": "The triggers or precipitants of the acute migraine attack.",
+  "from": "Cephalalgia (2007)."
+ },
+ "pm_17622911": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17622911/",
+  "title": "Recognition and treatment of menstrual migraine.",
+  "from": "The neurologist (2007)."
+ },
+ "pm_18427072": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/18427072/",
+  "title": "Acute treatment and prevention of menstrually related migraine headache: evidence-based review.",
+  "from": "Neurology (2008)."
+ },
+ "pm_1860135": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1860135/",
+  "title": "Chocolate is a migraine-provoking agent.",
+  "from": "Cephalalgia (1991)."
+ },
+ "pm_19029522": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19029522/",
+  "title": "Excessive acute migraine medication use and migraine progression.",
+  "from": "Neurology (2008)."
+ },
+ "pm_19273827": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19273827/",
+  "title": "Weather and air pollution as triggers of severe headaches.",
+  "from": "Neurology (2009)."
+ },
+ "pm_19586597": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19586597/",
+  "title": "Sinus problems as a cause of headache refractoriness and migraine chronification.",
+  "from": "Current pain and headache reports (2009)."
+ },
+ "pm_20039960": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20039960/",
+  "title": "Electronic momentary assessment of weather changes as a trigger of headaches in children.",
+  "from": "Headache (2010)."
+ },
+ "pm_20836574": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20836574/",
+  "title": "Prevention and treatment of menstrual migraine.",
+  "from": "Drugs (2010)."
+ },
+ "pm_20972799": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20972799/",
+  "title": "Weather sensitivity in migraineurs.",
+  "from": "Journal of neurology (2011)."
+ },
+ "pm_21921370": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21921370/",
+  "title": "Influence of barometric pressure in patients with migraine headache.",
+  "from": "Internal medicine (Tokyo, Japan) (2011)."
+ },
+ "pm_22113647": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22113647/",
+  "title": "A randomized trial on the effects of regular water intake in patients with recurrent headaches.",
+  "from": "Family practice (2012)."
+ },
+ "pm_22781106": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22781106/",
+  "title": "Morning headaches in snorers and their bed partners: a prospective diary study.",
+  "from": "Cephalalgia (2012)."
+ },
+ "pm_23093989": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23093989/",
+  "title": "In-flight medical emergencies.",
+  "from": "Deutsches Arzteblatt international (2012)."
+ },
+ "pm_23349357": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23349357/",
+  "title": "Lightning and its association with the frequency of headache in migraineurs: an observational cohort study.",
+  "from": "Cephalalgia (2013)."
+ },
+ "pm_23832131": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23832131/",
+  "title": "Odorant substances that trigger headaches in migraine patients.",
+  "from": "Cephalalgia (2014)."
+ },
+ "pm_23901394": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23901394/",
+  "title": "Randomized controlled trial: targeted neck cooling in the treatment of the migraine patient.",
+  "from": "Hawai'i journal of medicine & public health (2013)."
+ },
+ "pm_24126944": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24126944/",
+  "title": "Comparing patient and parent recall of 90-day and 30-day migraine disability using elements of the PedMIDAS and an Internet headache diary.",
+  "from": "Cephalalgia (2014)."
+ },
+ "pm_24359317": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24359317/",
+  "title": "Migraineurs with exercise-triggered attacks have a distinct migraine.",
+  "from": "The journal of headache and pain (2013)."
+ },
+ "pm_24670889": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24670889/",
+  "title": "Reduction in perceived stress as a migraine trigger: testing the \"let-down headache\" hypothesis.",
+  "from": "Neurology (2014)."
+ },
+ "pm_25138438": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25138438/",
+  "title": "Commercially available mobile phone headache diary apps: a systematic review.",
+  "from": "JMIR mHealth and uHealth (2014)."
+ },
+ "pm_25143550": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25143550/",
+  "title": "A new electronic diary tool for mapping and tracking spatial and temporal head pain patterns in migraine.",
+  "from": "Cephalalgia (2015)."
+ },
+ "pm_25398377": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25398377/",
+  "title": "Medication overuse headache.",
+  "from": "Current neurology and neuroscience reports (2015)."
+ },
+ "pm_25600718": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25600718/",
+  "title": "The acute treatment of migraine in adults: the american headache society evidence assessment of migraine pharmacotherapies.",
+  "from": "Headache (2015)."
+ },
+ "pm_25884860": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25884860/",
+  "title": "Diagnosis of acute stroke.",
+  "from": "American family physician (2015)."
+ },
+ "pm_26156076": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26156076/",
+  "title": "Migraine aura symptoms: Duration, succession and temporal relationship to headache.",
+  "from": "Cephalalgia (2016)."
+ },
+ "pm_26200171": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26200171/",
+  "title": "Increased water intake to reduce headache: learning from a critical appraisal.",
+  "from": "Journal of evaluation in clinical practice (2015)."
+ },
+ "pm_26487467": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26487467/",
+  "title": "Hypoxia triggers high-altitude headache with migraine features: A prospective trial.",
+  "from": "Cephalalgia (2016)."
+ },
+ "pm_26677204": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26677204/",
+  "title": "Effects of coffee/caffeine on brain health and disease: What should I tell my patients?.",
+  "from": "Practical neurology (2016)."
+ },
+ "pm_26702379": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26702379/",
+  "title": "Examination of fluctuations in atmospheric pressure related to migraine.",
+  "from": "SpringerPlus (2015)."
+ },
+ "pm_26886356": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/26886356/",
+  "title": "The migraine postdrome.",
+  "from": "Current opinion in neurology (2016)."
+ },
+ "pm_27189588": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27189588/",
+  "title": "Does monosodium glutamate really cause headache? : a systematic review of human studies.",
+  "from": "The journal of headache and pain (2016)."
+ },
+ "pm_27190022": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27190022/",
+  "title": "Migraine photophobia originating in cone-driven retinal pathways.",
+  "from": "Brain (2016)."
+ },
+ "pm_27335112": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27335112/",
+  "title": "The migraine postdrome: An electronic diary study.",
+  "from": "Neurology (2016)."
+ },
+ "pm_27774589": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27774589/",
+  "title": "Hormonal Contraceptives and Migraine With Aura-Is There Still a Risk?.",
+  "from": "Headache (2017)."
+ },
+ "pm_27779326": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27779326/",
+  "title": "Olfactory symptoms reported by migraineurs with and without auras.",
+  "from": "Headache (2016)."
+ },
+ "pm_27788038": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27788038/",
+  "title": "History of Migraine Predicts Headache at High Altitude.",
+  "from": "High altitude medicine & biology (2016)."
+ },
+ "pm_28699328": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28699328/",
+  "title": "Forecasting Individual Headache Attacks Using Perceived Stress: Development of a Multivariable Prediction Model for Persons With Episodic Migraine.",
+  "from": "Headache (2017)."
+ },
+ "pm_29966532": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29966532/",
+  "title": "Circadian rhythms of migraine attacks in episodic and chronic patients: a cross sectional study in a headache center population.",
+  "from": "BMC neurology (2018)."
+ },
+ "pm_30014214": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30014214/",
+  "title": "Forecasting Migraine Attacks and the Utility of Identifying Triggers.",
+  "from": "Current pain and headache reports (2018)."
+ },
+ "pm_30074547": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30074547/",
+  "title": "The Migraine Postdrome.",
+  "from": "Continuum (Minneapolis, Minn.) (2018)."
+ },
+ "pm_30587518": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30587518/",
+  "title": "Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list.",
+  "from": "Neurology (2019)."
+ },
+ "pm_30710346": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30710346/",
+  "title": "Treatment of medication overuse headache-A review.",
+  "from": "Acta neurologica Scandinavica (2019)."
+ },
+ "pm_30762717": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30762717/",
+  "title": "Neurobiology of Photophobia.",
+  "from": "Journal of neuro-ophthalmology (2019)."
+ },
+ "pm_30879843": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30879843/",
+  "title": "The Thunderclap Headache: Approach and Management in the Emergency Department.",
+  "from": "The Journal of emergency medicine (2019)."
+ },
+ "pm_30919414": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30919414/",
+  "title": "Headache Triggers as Surprise.",
+  "from": "Headache (2019)."
+ },
+ "pm_30961369": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30961369/",
+  "title": "Prevalence of headache attributed to aeroplane travel in headache outpatient populations: An Italian multicentric survey.",
+  "from": "Cephalalgia (2019)."
+ },
+ "pm_31113373": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31113373/",
+  "title": "Aids to management of headache disorders in primary care (2nd edition) : on behalf of the European Headache Federation and Lifting The Burden: the Global Campaign against Headache.",
+  "from": "The journal of headache and pain (2019)."
+ },
+ "pm_31402050": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31402050/",
+  "title": "Prospective Cohort Study of Caffeinated Beverage Intake as a Potential Trigger of Headaches among Migraineurs.",
+  "from": "The American journal of medicine (2019)."
+ },
+ "pm_31446321": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31446321/",
+  "title": "Weather, ambient air pollution, and risk of migraine headache onset among patients with migraine.",
+  "from": "Environment international (2019)."
+ },
+ "pm_31707623": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31707623/",
+  "title": "Headache and Barometric Pressure: a Narrative Review.",
+  "from": "Current pain and headache reports (2019)."
+ },
+ "pm_31843807": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31843807/",
+  "title": "Nightly sleep duration, fragmentation, and quality and daily risk of migraine.",
+  "from": "Neurology (2020)."
+ },
+ "pm_31893348": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31893348/",
+  "title": "Acute headache management in emergency department. A narrative review.",
+  "from": "Internal and emergency medicine (2020)."
+ },
+ "pm_31930318": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31930318/",
+  "title": "Associations between migraine attacks and nightly sleep characteristics among adults with episodic migraine: a prospective cohort study.",
+  "from": "Sleep (2020)."
+ },
+ "pm_32306754": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32306754/",
+  "title": "Prospective cohort study of daily alcoholic beverage intake as a potential trigger of headaches among adults with episodic migraine.",
+  "from": "Annals of medicine (2020)."
+ },
+ "pm_32349538": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32349538/",
+  "title": "Dizziness and vertigo during the prodromal phase and headache phase of migraine: A systematic review and meta-analysis.",
+  "from": "Cephalalgia (2020)."
+ },
+ "pm_32449944": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32449944/",
+  "title": "The Role of Diet and Nutrition in Migraine Triggers and Treatment: A Systematic Literature Review.",
+  "from": "Headache (2020)."
+ },
+ "pm_32529311": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32529311/",
+  "title": "Exercise and Migraine Prevention: a Review of the Literature.",
+  "from": "Current pain and headache reports (2020)."
+ },
+ "pm_32799667": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32799667/",
+  "title": "Comparing prospective headache diary and retrospective four-week headache questionnaire over 20 weeks: Secondary data analysis from a randomized controlled trial.",
+  "from": "Cephalalgia (2020)."
+ },
+ "pm_32858358": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32858358/",
+  "title": "Associations of daily weather and ambient air pollution with objectively assessed sleep duration and fragmentation: a prospective cohort study.",
+  "from": "Sleep medicine (2020)."
+ },
+ "pm_33022773": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33022773/",
+  "title": "Development and Internal Validation of a Multivariable Prediction Model for Individual Episodic Migraine Attacks Based on Daily Trigger Exposures.",
+  "from": "Headache (2020)."
+ },
+ "pm_33938248": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33938248/",
+  "title": "E-diary use in clinical headache practice: A prospective observational study.",
+  "from": "Cephalalgia (2021)."
+ },
+ "pm_34160823": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34160823/",
+  "title": "The American Headache Society Consensus Statement: Update on integrating new migraine treatments into clinical practice.",
+  "from": "Headache (2021)."
+ },
+ "pm_34268642": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34268642/",
+  "title": "Dehydration and Headache.",
+  "from": "Current pain and headache reports (2021)."
+ },
+ "pm_34281500": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34281500/",
+  "title": "The chronobiology of migraine: a systematic review.",
+  "from": "The journal of headache and pain (2021)."
+ },
+ "pm_34428465": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34428465/",
+  "title": "Was it something I ate? Understanding the bidirectional interaction of migraine and appetite neural circuits.",
+  "from": "Brain research (2021)."
+ },
+ "pm_35076091": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35076091/",
+  "title": "Diagnosis, consultation, treatment, and impact of migraine in the US: Results of the OVERCOME (US) study.",
+  "from": "Headache (2022)."
+ },
+ "pm_35774055": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/35774055/",
+  "title": "Migraine in the workplace.",
+  "from": "eNeurologicalSci (2022)."
+ },
+ "pm_36126007": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36126007/",
+  "title": "Acute Headache in Adults: A Diagnostic Approach.",
+  "from": "American family physician (2022)."
+ },
+ "pm_36224519": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36224519/",
+  "title": "European Headache Federation (EHF) consensus on the definition of effective treatment of a migraine attack and of triptan failure.",
+  "from": "The journal of headache and pain (2022)."
+ },
+ "pm_36371152": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36371152/",
+  "title": "Premonitory symptoms in migraine: a systematic review and meta-analysis of observational studies reporting prevalence or relative frequency.",
+  "from": "The journal of headache and pain (2022)."
+ },
+ "pm_36395587": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36395587/",
+  "title": "Predictors of treatment-response to acute prescription medications in migraine: Results from the American Migraine Prevalence and Prevention (AMPP) Study.",
+  "from": "Clinical neurology and neurosurgery (2022)."
+ },
+ "pm_36437596": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36437596/",
+  "title": "Alcohol as a trigger of migraine attacks in people with migraine. Results from a large prospective cohort study in English-speaking countries.",
+  "from": "Headache (2022)."
+ },
+ "pm_36452165": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36452165/",
+  "title": "Various presentations of the olfactory hallucination in two patients with migraine disease: Case report.",
+  "from": "Frontiers in neurology (2022)."
+ },
+ "pm_36651502": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36651502/",
+  "title": "The role of avoiding known triggers, embracing protectors, and adhering to healthy lifestyle recommendations in migraine prophylaxis: Insights from a prospective cohort of 1125 people with episodic migraine.",
+  "from": "Headache (2023)."
+ },
+ "pm_36732518": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36732518/",
+  "title": "Medication overuse headache.",
+  "from": "Nature reviews. Disease primers (2023)."
+ },
+ "pm_36853848": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/36853848/",
+  "title": "Investigating the effects of weather on headache occurrence using a smartphone application and artificial intelligence: A retrospective observational cross-sectional study.",
+  "from": "Headache (2023)."
+ },
+ "pm_37096352": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37096352/",
+  "title": "Forecasting migraine with machine learning based on mobile phone diary and wearable data.",
+  "from": "Cephalalgia (2023)."
+ },
+ "pm_37615752": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37615752/",
+  "title": "Risk factors for migraine disease progression: a narrative review for a patient-centered approach.",
+  "from": "Journal of neurology (2023)."
+ },
+ "pm_37669991": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37669991/",
+  "title": "Improvement of morning headache in adults with obstructive sleep apnea after positive airway pressure therapy.",
+  "from": "Scientific reports (2023)."
+ },
+ "pm_37859647": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37859647/",
+  "title": "Narrow band green light effects on headache, photophobia, sleep, and anxiety among migraine patients: an open-label study conducted online using daily headache diary.",
+  "from": "Frontiers in neurology (2023)."
+ },
+ "pm_37979595": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37979595/",
+  "title": "Ubrogepant for the treatment of migraine attacks during the prodrome: a phase 3, multicentre, randomised, double-blind, placebo-controlled, crossover trial in the USA.",
+  "from": "Lancet (London, England) (2023)."
+ },
+ "pm_38200966": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38200966/",
+  "title": "Weekend Headaches in School-Age Children.",
+  "from": "Healthcare (Basel, Switzerland) (2023)."
+ },
+ "pm_38279931": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38279931/",
+  "title": "Migraine headache and aura induced by hypoxia.",
+  "from": "The Journal of physiology (2024)."
+ },
+ "pm_38318677": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38318677/",
+  "title": "Habitual caffeinated beverage consumption and headaches among adults with episodic migraine: A prospective cohort study.",
+  "from": "Headache (2024)."
+ },
+ "pm_38466028": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38466028/",
+  "title": "Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update.",
+  "from": "Headache (2024)."
+ },
+ "pm_38568487": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/38568487/",
+  "title": "Acute Treatment of Migraine.",
+  "from": "Continuum (Minneapolis, Minn.) (2024)."
+ },
+ "pm_39099427": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39099427/",
+  "title": "Artificial intelligence and headache.",
+  "from": "Cephalalgia (2024)."
+ },
+ "pm_39380339": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39380339/",
+  "title": "Insights from triggers and prodromal symptoms on how migraine attacks start: The threshold hypothesis.",
+  "from": "Cephalalgia (2024)."
+ },
+ "pm_39408380": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39408380/",
+  "title": "The Evidence for Diet as a Treatment in Migraine-A Review.",
+  "from": "Nutrients (2024)."
+ },
+ "pm_39585691": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39585691/",
+  "title": "Outcomes in Randomized Clinical Trials Testing Changes in Daily Water Intake: A Systematic Review.",
+  "from": "JAMA network open (2024)."
+ },
+ "pm_39899861": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39899861/",
+  "title": "Prevention of Episodic Migraine Headache Using Pharmacologic Treatments in Outpatient Settings: A Clinical Guideline From the American College of Physicians.",
+  "from": "Annals of internal medicine (2025)."
+ },
+ "pm_39968795": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/39968795/",
+  "title": "Behavioral interventions for migraine prevention: A systematic review and meta-analysis.",
+  "from": "Headache (2025)."
+ },
+ "pm_40096690": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40096690/",
+  "title": "Pharmacologic Treatments of Acute Episodic Migraine Headache in Outpatient Settings: A Clinical Guideline From the American College of Physicians.",
+  "from": "Annals of internal medicine (2025)."
+ },
+ "pm_40140884": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40140884/",
+  "title": "Irregular meal and migraine headache: a scoping review.",
+  "from": "BMC nutrition (2025)."
+ },
+ "pm_40246758": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40246758/",
+  "title": "Association between weather conditions and migraine: a systematic review and meta-analysis.",
+  "from": "Journal of neurology (2025)."
+ },
+ "pm_40355614": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40355614/",
+  "title": "Ubrogepant for the treatment of migraine prodromal symptoms: an exploratory analysis from the randomized phase 3 PRODROME trial.",
+  "from": "Nature medicine (2025)."
+ },
+ "pm_40378325": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/40378325/",
+  "title": "Migraine Headache Prophylaxis.",
+  "from": "American family physician (2025)."
+ },
+ "pm_41245912": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41245912/",
+  "title": "Impact of Barometric Pressure Changes on the Severity, Frequency, and Duration of Migraine Attacks: A Systematic Review of the Literature.",
+  "from": "Cureus (2025)."
+ },
+ "pm_41377954": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41377954/",
+  "title": "Can smartwatches predict migraines? Using machine learning (ML) with wearable-derived nocturnal autonomic nervous system (ANS) and sleep metrics for headache prediction.",
+  "from": "Research square (2025)."
+ },
+ "pm_41410272": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41410272/",
+  "title": "Introducing the four dimensions 4D migraine scale: A composite score proposal evaluating migraine severity and treatment efficacy.",
+  "from": "Cephalalgia (2025)."
+ },
+ "pm_41444043": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41444043/",
+  "title": "Is it time to think about chronotherapy in migraine.",
+  "from": "Neurotherapeutics (2026)."
+ },
+ "pm_41820035": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41820035/",
+  "title": "Guidelines for the diagnosis and treatment of obstructive sleep apnea in adults (2025).",
+  "from": "Zhonghua jie he he hu xi za zhi = Zhonghua jiehe he huxi zazhi = Chinese journal of tuberculosis and respiratory diseases (2026)."
+ },
+ "pm_41913100": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41913100/",
+  "title": "Forecasting migraine with time-series machine learning from mobile health data.",
+  "from": "The journal of headache and pain (2026)."
+ },
+ "pm_41934093": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/41934093/",
+  "title": "Migraine across the menopausal transition and beyond: A narrative review.",
+  "from": "Headache (2026)."
+ },
+ "pm_42096712": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42096712/",
+  "title": "Combined Oral Contraceptives and Stroke Risk in Individuals With Migraine With Aura.",
+  "from": "Obstetrics and gynecology (2026)."
+ },
+ "pm_42312356": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42312356/",
+  "title": "Weekend headache in migraine - fact or fiction? An observational study from DMKG-app data.",
+  "from": "Cephalalgia (2026)."
+ },
+ "pm_42500087": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42500087/",
+  "title": "Osmophobia in Patients With Migraine: A Systematic Review and Meta-Analysis.",
+  "from": "World journal of otorhinolaryngology - head and neck surgery (2026)."
+ },
+ "pm_42603831": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42603831/",
+  "title": "Digital screen exposure and migraine burden: a systematic review and meta-analysis.",
+  "from": "Journal of neurology (2026)."
+ },
+ "pm_42735433": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42735433/",
+  "title": "Daily Reminders Increase Adherence to an Electronic Headache Diary (DMKG-App): Retrospective Longitudinal Cohort Study.",
+  "from": "JMIR mHealth and uHealth (2026)."
+ },
+ "pm_42779178": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42779178/",
+  "title": "Airplane headache: a scoping review of mechanisms and reported therapeutic strategies.",
+  "from": "Pain management (2026)."
+ },
+ "pm_42798512": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42798512/",
+  "title": "Evaluating migraine tracking methods: a study of headache diary use in Lithuania.",
+  "from": "Frontiers in neurology (2026)."
+ },
+ "pm_4838915": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4838915/",
+  "title": "Effect of chocolate in migraine: a double-blind study.",
+  "from": "Journal of neurology, neurosurgery, and psychiatry (1974)."
+ },
+ "pm_7644049": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/7644049/",
+  "title": "Oral sumatriptan in preventing headache recurrence after treatment of migraine attacks with subcutaneous sumatriptan.",
+  "from": "Neurology (1995)."
+ },
+ "pm_9074294": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9074294/",
+  "title": "Prevalence of migraine and headache in a high-altitude town of Peru: a population-based study.",
+  "from": "Headache (1997)."
+ },
+ "pm_9453274": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9453274/",
+  "title": "A double-blind provocative study of chocolate as a trigger of headache.",
+  "from": "Cephalalgia (1997)."
+ },
+ "va_claim": {
+  "url": "https://www.va.gov/disability/how-to-file-claim/",
+  "title": "How To File A VA Disability Claim.",
+  "from": "US Department of Veterans Affairs."
+ },
+ "va_dbq_pdf": {
+  "url": "https://www.benefits.va.gov/compensation/dbq_publicdbqs.asp",
+  "title": "Public Disability Benefits Questionnaires (DBQs) - Compensation.",
+  "from": "US Department of Veterans Affairs."
+ },
+ "va_evidence": {
+  "url": "https://www.va.gov/disability/how-to-file-claim/evidence-needed/",
+  "title": "Evidence Needed For Your Disability Claim.",
+  "from": "US Department of Veterans Affairs."
+ },
+ "va_exam": {
+  "url": "https://www.va.gov/resources/va-claim-exam/",
+  "title": "VA Claim Exam (C&P Exam).",
+  "from": "US Department of Veterans Affairs."
+ },
+ "womenshealth": {
+  "url": "https://womenshealth.gov/a-z-topics/migraine",
+  "title": "Migraine.",
+  "from": "Office on Women's Health, US Department of Health and Human Services."
+ }
+}

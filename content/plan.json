@@ -1,0 +1,290 @@
+[
+ {
+  "hub": "diary",
+  "slug": "how-to-keep-a-migraine-diary",
+  "url": "/diary/how-to-keep-a-migraine-diary/",
+  "cta": "slide"
+ },
+ {
+  "hub": "diary",
+  "slug": "migraine-diary-printable",
+  "url": "/diary/migraine-diary-printable/",
+  "cta": "doctor"
+ },
+ {
+  "hub": "diary",
+  "slug": "migraine-diary-example",
+  "url": "/diary/migraine-diary-example/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "diary",
+  "slug": "migraine-log-for-va-claim",
+  "url": "/diary/migraine-log-for-va-claim/",
+  "cta": "doctor"
+ },
+ {
+  "hub": "diary",
+  "slug": "headache-days-vs-migraine-days",
+  "url": "/diary/headache-days-vs-migraine-days/",
+  "cta": "slide"
+ },
+ {
+  "hub": "diary",
+  "slug": "migraine-pain-scale",
+  "url": "/diary/migraine-pain-scale/",
+  "cta": "slide"
+ },
+ {
+  "hub": "diary",
+  "slug": "choose-a-migraine-tracker-app",
+  "url": "/diary/choose-a-migraine-tracker-app/",
+  "cta": "slide"
+ },
+ {
+  "hub": "diary",
+  "slug": "move-migraine-buddy-diary",
+  "url": "/diary/move-migraine-buddy-diary/",
+  "cta": "import"
+ },
+ {
+  "hub": "diary",
+  "slug": "log-a-migraine-when-screens-hurt",
+  "url": "/diary/log-a-migraine-when-screens-hurt/",
+  "cta": "voice"
+ },
+ {
+  "hub": "weather",
+  "slug": "barometric-pressure-migraine",
+  "url": "/weather/barometric-pressure-migraine/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "what-barometric-pressure-causes-headaches",
+  "url": "/weather/what-barometric-pressure-causes-headaches/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "migraine-forecast",
+  "url": "/weather/migraine-forecast/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "check-barometric-pressure-on-iphone",
+  "url": "/weather/check-barometric-pressure-on-iphone/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "barometric-pressure-headache-relief",
+  "url": "/weather/barometric-pressure-headache-relief/",
+  "cta": "rest"
+ },
+ {
+  "hub": "weather",
+  "slug": "thunderstorms-and-migraine",
+  "url": "/weather/thunderstorms-and-migraine/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "altitude-and-flying-migraine",
+  "url": "/weather/altitude-and-flying-migraine/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "weather",
+  "slug": "heat-and-migraine",
+  "url": "/weather/heat-and-migraine/",
+  "cta": "pressure"
+ },
+ {
+  "hub": "triggers",
+  "slug": "migraine-triggers-list",
+  "url": "/triggers/migraine-triggers-list/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "find-your-migraine-triggers",
+  "url": "/triggers/find-your-migraine-triggers/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "trigger-or-early-symptom",
+  "url": "/triggers/trigger-or-early-symptom/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "food-triggers",
+  "url": "/triggers/food-triggers/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "caffeine-and-migraine",
+  "url": "/triggers/caffeine-and-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "alcohol-and-migraine",
+  "url": "/triggers/alcohol-and-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "dehydration-and-migraine",
+  "url": "/triggers/dehydration-and-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "sleep-and-migraine",
+  "url": "/triggers/sleep-and-migraine/",
+  "cta": "sleep"
+ },
+ {
+  "hub": "triggers",
+  "slug": "weekend-migraine",
+  "url": "/triggers/weekend-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "period-migraine",
+  "url": "/triggers/period-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "light-and-screens-migraine",
+  "url": "/triggers/light-and-screens-migraine/",
+  "cta": "rest"
+ },
+ {
+  "hub": "triggers",
+  "slug": "smells-and-migraine",
+  "url": "/triggers/smells-and-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "exercise-and-migraine",
+  "url": "/triggers/exercise-and-migraine/",
+  "cta": "triggers"
+ },
+ {
+  "hub": "triggers",
+  "slug": "morning-migraine",
+  "url": "/triggers/morning-migraine/",
+  "cta": "sleep"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-phases",
+  "url": "/symptoms/migraine-phases/",
+  "cta": "slide"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-prodrome",
+  "url": "/symptoms/migraine-prodrome/",
+  "cta": "slide"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-hangover",
+  "url": "/symptoms/migraine-hangover/",
+  "cta": "rest"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-aura",
+  "url": "/symptoms/migraine-aura/",
+  "cta": "slide"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "how-long-does-a-migraine-last",
+  "url": "/symptoms/how-long-does-a-migraine-last/",
+  "cta": "rest"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-vs-headache",
+  "url": "/symptoms/migraine-vs-headache/",
+  "cta": "slide"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "sinus-headache-or-migraine",
+  "url": "/symptoms/sinus-headache-or-migraine/",
+  "cta": "slide"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "migraine-on-one-side",
+  "url": "/symptoms/migraine-on-one-side/",
+  "cta": "where"
+ },
+ {
+  "hub": "symptoms",
+  "slug": "when-to-go-to-the-er-for-a-migraine",
+  "url": "/symptoms/when-to-go-to-the-er-for-a-migraine/",
+  "cta": "doctor"
+ },
+ {
+  "hub": "relief",
+  "slug": "migraine-action-plan",
+  "url": "/relief/migraine-action-plan/",
+  "cta": "rest"
+ },
+ {
+  "hub": "relief",
+  "slug": "what-to-do-during-a-migraine",
+  "url": "/relief/what-to-do-during-a-migraine/",
+  "cta": "rest"
+ },
+ {
+  "hub": "relief",
+  "slug": "medication-overuse-headache",
+  "url": "/relief/medication-overuse-headache/",
+  "cta": "medicine"
+ },
+ {
+  "hub": "relief",
+  "slug": "migraine-medicine-types",
+  "url": "/relief/migraine-medicine-types/",
+  "cta": "medicine"
+ },
+ {
+  "hub": "relief",
+  "slug": "did-my-migraine-medicine-work",
+  "url": "/relief/did-my-migraine-medicine-work/",
+  "cta": "medicine"
+ },
+ {
+  "hub": "relief",
+  "slug": "migraine-doctor-appointment",
+  "url": "/relief/migraine-doctor-appointment/",
+  "cta": "doctor"
+ },
+ {
+  "hub": "relief",
+  "slug": "migraine-at-work",
+  "url": "/relief/migraine-at-work/",
+  "cta": "doctor"
+ },
+ {
+  "hub": "relief",
+  "slug": "fmla-for-migraine",
+  "url": "/relief/fmla-for-migraine/",
+  "cta": "doctor"
+ }
+]
